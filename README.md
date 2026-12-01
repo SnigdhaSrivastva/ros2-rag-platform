@@ -1,4 +1,4 @@
-# ROS2 RAG Platform
+# ROS2 RAG Platform: Robotics Documentation Assistant
 
 [![CI](https://github.com/SnigdhaSrivastva/ros2-rag-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/SnigdhaSrivastva/ros2-rag-platform/actions/workflows/ci.yml)
 
